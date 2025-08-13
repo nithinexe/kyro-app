@@ -1,0 +1,5 @@
+{
+  "description": "An e-waste recycling platform that rewards users with points and coupons for scheduling e-waste pickups. Features include a pickup scheduling form, an AI-powered item identifier using Gemini, a gamified leaderboard, and a rewards section.",
+  "requestFramePermissions": [],
+  "name": "App"
+}
